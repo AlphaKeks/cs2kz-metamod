@@ -5,29 +5,31 @@ Generated for: /home/runner/work/cs2kz-metamod/cs2kz-metamod
 
 SUMMARY
 ----------------------------------------------------------------------
-Total languages: 13
-Total phrases: 725
-Phrases with missing translations: 509
-Total missing translation entries: 2858
+Total languages: 15
+Total phrases: 1269
+Phrases with missing translations: 1051
+Total missing translation entries: 8517
 
 LANGUAGE COVERAGE (Phrases)
 ----------------------------------------------------------------------
 
-  chi (schinese)       [███████████████████░]  98.9% (717/725)
-  de (german)          [██████████████░░░░░░]  70.8% (513/725)
-  en (english)         [████████████████████] 100.0% (725/725)
-  es (spanish)         [█████████████░░░░░░░]  67.6% (490/725)
-  fi (finnish)         [██████░░░░░░░░░░░░░░]  32.1% (233/725)
-  it (italian)         [██████░░░░░░░░░░░░░░]  31.0% (225/725)
-  ko (korean)          [███████████████████░]  99.7% (723/725)
-  lv (latvian)         [█████████░░░░░░░░░░░]  45.2% (328/725)
-  pl (polish)          [██████████████░░░░░░]  71.0% (515/725)
-  ru (russian)         [███████████████████░]  99.4% (721/725)
-  sv (swedish)         [██████████░░░░░░░░░░]  54.1% (392/725)
-  tr (turkish)         [███████░░░░░░░░░░░░░]  36.1% (262/725)
-  ua (ukrainian)       [███████████████████░]  99.7% (723/725)
+  chi (schinese)       [███████████████░░░░░]  79.9% (1014/1269)
+  de (german)          [████████░░░░░░░░░░░░]  41.1% (521/1269)
+  en (english)         [████████████████████] 100.0% (1269/1269)
+  es (spanish)         [███████░░░░░░░░░░░░░]  38.2% (485/1269)
+  fi (finnish)         [███░░░░░░░░░░░░░░░░░]  18.5% (235/1269)
+  it (italian)         [███░░░░░░░░░░░░░░░░░]  17.9% (227/1269)
+  ko (koreana)         [██████████░░░░░░░░░░]  51.6% (655/1269)
+  lv (latvian)         [█████░░░░░░░░░░░░░░░]  25.9% (329/1269)
+  nl (dutch)           [████████████████████] 100.0% (1269/1269)
+  pl (polish)          [████████░░░░░░░░░░░░]  41.2% (523/1269)
+  ru (russian)         [███████████████░░░░░]  78.5% (996/1269)
+  sv (swedish)         [██████░░░░░░░░░░░░░░]  31.0% (393/1269)
+  tr (turkish)         [████░░░░░░░░░░░░░░░░]  20.8% (264/1269)
+  ua (ukrainian)       [████████████████████] 100.0% (1269/1269)
+  zho (tchinese)       [████████████████░░░░]  84.2% (1069/1269)
 
-Global languages (13): chi, de, en, es, fi, it, ko, lv, pl, ru, sv, tr, ua
+Global languages (15): chi, de, en, es, fi, it, ko, lv, nl, pl, ru, sv, tr, ua, zho
 
 ======================================================================
 MENU TRANSLATION STATUS
@@ -70,1109 +72,2208 @@ MENU TRANSLATION STATUS
 DETAILED MISSING TRANSLATIONS (Phrases)
 ======================================================================
 
-cs2kz-anticheat.phrases.txt
+translations/cs2kz-anticheat.phrases.txt
 ----------------------------------------------------------------------
   Line 3: "Kick Player m_yaw"
     Missing (2): it, tr
-  Line 17: "Kick Player m_yaw (Console)"
+  Line 19: "Kick Player m_yaw (Console)"
     Missing (2): it, tr
-  Line 31: "Kick Player fps_max"
+  Line 35: "Kick Player fps_max"
     Missing (2): it, tr
-  Line 45: "Kick Player fps_max (Console)"
+  Line 51: "Kick Player fps_max (Console)"
     Missing (2): it, tr
-  Line 59: "Anti-Cheat Warning"
+  Line 67: "Anti-Cheat Warning"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 68: "Cheater Warning"
+  Line 78: "Cheater Warning"
     Missing (7): de, fi, it, lv, pl, sv, tr
 
-cs2kz-api.phrases.txt
+translations/cs2kz-api.phrases.txt
 ----------------------------------------------------------------------
   Line 3: "Global Check"
     Missing (2): it, tr
-  Line 18: "Non Global Map Warning"
+  Line 20: "Non Global Map Warning"
     Missing (7): de, fi, it, lv, pl, sv, tr
 
-cs2kz-beam.phrases.txt
+translations/cs2kz-beam.phrases.txt
 ----------------------------------------------------------------------
   Line 3: "Beam Changed (None)"
     Missing (4): fi, it, lv, tr
-  Line 15: "Beam Changed (Ground)"
+  Line 17: "Beam Changed (Ground)"
     Missing (4): fi, it, lv, tr
-  Line 27: "Beam Changed (Feet)"
+  Line 31: "Beam Changed (Feet)"
     Missing (4): fi, it, lv, tr
-  Line 39: "Beam Offset Command Usage"
+  Line 45: "Beam Offset Command Usage"
     Missing (4): fi, it, lv, tr
-  Line 51: "Beam Command Usage"
+  Line 59: "Beam Command Usage"
     Missing (4): fi, it, lv, tr
-  Line 63: "Current Beam Offset"
+  Line 73: "Current Beam Offset"
     Missing (4): fi, it, lv, tr
 
-cs2kz-checkpoint.phrases.txt
+translations/cs2kz-checkpoint.phrases.txt
 ----------------------------------------------------------------------
-  Line 117: "Can't Teleport (Limit Reached)"
+  Line 131: "Can't Teleport (Limit Reached)"
     Missing (5): fi, it, lv, sv, tr
-  Line 272: "Checkpoints Cleared By Map"
+  Line 306: "Checkpoints Cleared By Map"
     Missing (2): fi, it
-  Line 286: "Checkpoint Options - Checkpoint Sound - Enable"
+  Line 322: "Checkpoint Options - Checkpoint Sound - Enable"
     Missing (4): fi, it, lv, tr
-  Line 298: "Checkpoint Options - Checkpoint Sound - Disable"
+  Line 336: "Checkpoint Options - Checkpoint Sound - Disable"
     Missing (4): fi, it, lv, tr
-  Line 310: "Checkpoint Options - Teleport Sound - Enable"
+  Line 350: "Checkpoint Options - Teleport Sound - Enable"
     Missing (4): fi, it, lv, tr
-  Line 322: "Checkpoint Options - Teleport Sound - Disable"
+  Line 364: "Checkpoint Options - Teleport Sound - Disable"
     Missing (4): fi, it, lv, tr
-  Line 334: "Checkpoint Options - Checkpoint Message - Enable"
+  Line 378: "Checkpoint Options - Checkpoint Message - Enable"
     Missing (5): fi, it, lv, sv, tr
-  Line 345: "Checkpoint Options - Checkpoint Message - Disable"
+  Line 391: "Checkpoint Options - Checkpoint Message - Disable"
     Missing (5): fi, it, lv, sv, tr
 
-cs2kz-commands.phrases.txt
+translations/cs2kz-commands.phrases.txt
 ----------------------------------------------------------------------
-  Line 35: "Command Help Response Category Hint (Console)"
+  Line 39: "Command Help Response Category Hint (Console)"
     Missing (3): fi, it, tr
-  Line 50: "Command List Header - Name"
+  Line 56: "Command List Header - Name"
     Missing (3): fi, it, tr
-  Line 63: "Command List Header - Description"
+  Line 71: "Command List Header - Description"
     Missing (3): fi, it, tr
-  Line 76: "Command List - Checkpoint"
+  Line 86: "Command List - Checkpoint"
     Missing (3): fi, it, tr
-  Line 89: "Command List - Record"
+  Line 101: "Command List - Record"
     Missing (3): fi, it, tr
-  Line 102: "Command List - Jumpstats"
+  Line 116: "Command List - Jumpstats"
     Missing (3): fi, it, tr
-  Line 115: "Command List - Measure"
+  Line 131: "Command List - Measure"
     Missing (3): fi, it, tr
-  Line 128: "Command List - ModeStyle"
+  Line 146: "Command List - ModeStyle"
     Missing (3): fi, it, tr
-  Line 141: "Command List - Preference"
+  Line 161: "Command List - Preference"
     Missing (3): fi, it, tr
-  Line 154: "Command List - Racing"
+  Line 176: "Command List - Racing"
     Missing (3): fi, it, tr
-  Line 167: "Command List - Replay"
+  Line 191: "Command List - Replay"
     Missing (3): fi, it, tr
-  Line 180: "Command List - Saveloc"
+  Line 206: "Command List - Saveloc"
     Missing (3): fi, it, tr
-  Line 193: "Command List - Spec"
+  Line 221: "Command List - Spec"
     Missing (3): fi, it, tr
-  Line 206: "Command List - Status"
+  Line 236: "Command List - Status"
     Missing (3): fi, it, tr
-  Line 219: "Command List - Timer"
+  Line 251: "Command List - Timer"
     Missing (3): fi, it, tr
-  Line 232: "Command List - Player"
+  Line 266: "Command List - Player"
     Missing (3): fi, it, tr
-  Line 245: "Command List - Global"
+  Line 281: "Command List - Global"
     Missing (3): fi, it, tr
-  Line 258: "Command List - Misc"
+  Line 296: "Command List - Misc"
     Missing (3): fi, it, tr
-  Line 271: "Command List - Map"
+  Line 311: "Command List - Map"
     Missing (3): fi, it, tr
-  Line 284: "Command List - HUD"
+  Line 326: "Command List - HUD"
     Missing (3): fi, it, tr
-  Line 506: "Command Description - kz_cpsound"
+  Line 576: "Command Description - kz_cpsound"
     Missing (4): fi, it, lv, tr
-  Line 518: "Command Description - kz_tpsound"
+  Line 590: "Command Description - kz_tpsound"
     Missing (4): fi, it, lv, tr
-  Line 626: "Command Description - kz_jsfailstats"
+  Line 604: "Command Description - kz_fonts"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 721: "Command Description - kz_jsfailstats"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 635: "Command Description - kz_jsfailstatsconsole"
+  Line 732: "Command Description - kz_jsfailstatsconsole"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 644: "Command Description - kz_jstier"
+  Line 743: "Command Description - kz_jstier"
     Missing (4): fi, it, lv, tr
-  Line 656: "Command Description - kz_jstierconsole"
+  Line 757: "Command Description - kz_jstierhud"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 766: "Command Description - kz_jstierconsole"
     Missing (4): fi, it, lv, tr
-  Line 668: "Command Description - kz_jsbroadcastsound"
+  Line 780: "Command Description - kz_jsbroadcastsound"
     Missing (4): fi, it, lv, tr
-  Line 680: "Command Description - kz_jsbroadcastconsole"
+  Line 794: "Command Description - kz_jsbroadcastconsole"
     Missing (5): fi, it, lv, sv, tr
-  Line 691: "Command Description - kz_jsextend"
+  Line 807: "Command Description - kz_jsextend"
     Missing (4): fi, it, lv, tr
-  Line 703: "Command Description - kz_jsvolume"
+  Line 821: "Command Description - kz_jsvolume"
     Missing (4): fi, it, lv, tr
-  Line 795: "Command Description - kz_specs"
+  Line 925: "Command Description - kz_specs"
     Missing (4): fi, it, lv, tr
-  Line 1015: "Command Description - kz_lj"
+  Line 1101: "Command Description - kz_tutorial"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 1179: "Command Description - kz_lj"
     Missing (3): fi, it, tr
-  Line 1028: "Command Description - kz_ljarea"
+  Line 1194: "Command Description - kz_ljarea"
     Missing (3): fi, it, tr
-  Line 1041: "Command Description - kz_jsarea"
+  Line 1209: "Command Description - kz_jsarea"
     Missing (3): fi, it, tr
-  Line 1054: "Command Description - kz_end"
+  Line 1224: "Command Description - kz_end"
     Missing (3): fi, it, tr
-  Line 1195: "Command Description - kz_ctop"
+  Line 1257: "Command Description - kz_stopsound"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 1389: "Command Description - kz_ctop"
     Missing (1): fi
-  Line 1210: "Command Description - kz_coursetop"
+  Line 1406: "Command Description - kz_coursetop"
     Missing (1): fi
-  Line 1225: "Command Description - kz_maptop"
+  Line 1423: "Command Description - kz_maptop"
     Missing (1): fi
-  Line 1240: "Command Description - kz_gctop"
+  Line 1440: "Command Description - kz_gctop"
     Missing (1): fi
-  Line 1255: "Command Description - kz_gcoursetop"
+  Line 1457: "Command Description - kz_gcoursetop"
     Missing (1): fi
-  Line 1270: "Command Description - kz_gmaptop"
+  Line 1474: "Command Description - kz_gmaptop"
     Missing (1): fi
-  Line 1285: "Command Description - kz_sctop"
+  Line 1491: "Command Description - kz_sctop"
     Missing (1): fi
-  Line 1300: "Command Description - kz_scoursetop"
+  Line 1508: "Command Description - kz_scoursetop"
     Missing (1): fi
-  Line 1315: "Command Description - kz_smaptop"
+  Line 1525: "Command Description - kz_smaptop"
     Missing (1): fi
-  Line 1330: "Command Description - kz_comparelevel"
+  Line 1542: "Command Description - kz_comparelevel"
     Missing (3): fi, it, tr
-  Line 1343: "Command Description - kz_playercheck"
+  Line 1557: "Command Description - kz_playercheck"
     Missing (2): fi, it
-  Line 1357: "Command Description - kz_pc"
+  Line 1573: "Command Description - kz_pc"
     Missing (2): fi, it
-  Line 1371: "Command Description - kz_course"
+  Line 1589: "Command Description - kz_course"
     Missing (5): fi, it, lv, sv, tr
-  Line 1382: "Command Description - kz_courses"
+  Line 1602: "Command Description - kz_courses"
     Missing (2): fi, it
-  Line 1396: "Command Description - kz_spb"
+  Line 1618: "Command Description - kz_spb"
     Missing (3): fi, it, tr
-  Line 1409: "Command Description - kz_gpb"
+  Line 1633: "Command Description - kz_gpb"
     Missing (3): fi, it, tr
-  Line 1422: "Command Description - kz_globalcheck"
+  Line 1648: "Command Description - kz_globalcheck"
     Missing (3): fi, it, tr
-  Line 1435: "Command Description - kz_gc"
+  Line 1663: "Command Description - kz_gc"
     Missing (3): fi, it, tr
-  Line 1448: "Command Description - kz_beam"
+  Line 1678: "Command Description - kz_beam"
     Missing (4): fi, it, lv, tr
-  Line 1460: "Command Description - kz_beamoffset"
+  Line 1692: "Command Description - kz_beamoffset"
     Missing (4): fi, it, lv, tr
-  Line 1472: "Command Description - kz_measure"
+  Line 1706: "Command Description - kz_measure"
     Missing (4): fi, it, lv, tr
-  Line 1484: "Command Description - kz_measurestart"
+  Line 1720: "Command Description - kz_measurestart"
     Missing (4): fi, it, lv, tr
-  Line 1496: "Command Description - kz_measureend"
+  Line 1734: "Command Description - kz_measureend"
     Missing (4): fi, it, lv, tr
-  Line 1508: "Command Description - kz_ztopwatch"
+  Line 1748: "Command Description - kz_ztopwatch"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 1516: "Command Description - kz_measureblock"
+  Line 1758: "Command Description - kz_measureblock"
     Missing (4): fi, it, lv, tr
-  Line 1528: "Command Description - kz_paint"
+  Line 1772: "Command Description - kz_paint"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 1537: "Command Description - kz_paintcolor"
+  Line 1783: "Command Description - kz_paintcolor"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 1546: "Command Description - kz_paintsize"
+  Line 1794: "Command Description - kz_paintsize"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 1555: "Command Description - kz_togglepaint"
+  Line 1805: "Command Description - kz_togglepaint"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 1564: "Command Description - kz_showpaint"
+  Line 1816: "Command Description - kz_showpaint"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 1573: "Command Description - kz_cleardecals"
+  Line 1827: "Command Description - kz_cleardecals"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 1582: "Command Description - kz_timerstopsound"
+  Line 1838: "Command Description - kz_timerstopsound"
     Missing (4): fi, it, lv, tr
-  Line 1594: "Command Description - kz_autohideweapon"
+  Line 1852: "Command Description - kz_autohideweapon"
     Missing (4): fi, it, lv, tr
-  Line 1606: "Command Description - kz_pistol"
+  Line 1866: "Command Description - kz_pistol"
     Missing (4): fi, it, lv, tr
-  Line 1618: "Command Description - kz_rpsave"
+  Line 1880: "Command Description - kz_rpsave"
     Missing (5): fi, it, lv, sv, tr
-  Line 1629: "Command Description - kz_replay"
+  Line 1893: "Command Description - kz_replay"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 1638: "Command Description - kz_replays"
+  Line 1904: "Command Description - kz_replays"
     Missing (5): fi, it, lv, sv, tr
-  Line 1649: "Command Description - kz_rpgoto"
+  Line 1917: "Command Description - kz_rpgoto"
     Missing (5): fi, it, lv, sv, tr
-  Line 1660: "Command Description - kz_rpgototick"
+  Line 1930: "Command Description - kz_rpgototick"
     Missing (5): fi, it, lv, sv, tr
-  Line 1671: "Command Description - kz_rpinfo"
+  Line 1943: "Command Description - kz_rpinfo"
     Missing (5): fi, it, lv, sv, tr
-  Line 1682: "Command Description - kz_rppause"
+  Line 1956: "Command Description - kz_rppause"
     Missing (5): fi, it, lv, sv, tr
-  Line 1693: "Command Description - kz_rploadprogress"
+  Line 1969: "Command Description - kz_rptimescale"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 1977: "Command Description - kz_rploadprogress"
     Missing (5): fi, it, lv, sv, tr
-  Line 1704: "Command Description - kz_rpcancelload"
+  Line 1990: "Command Description - kz_rpcancelload"
     Missing (5): fi, it, lv, sv, tr
-  Line 1715: "Command Description - kz_recordvolume"
+  Line 2003: "Command Description - kz_recordvolume"
     Missing (5): fi, it, lv, sv, tr
-  Line 1726: "Command Description - kz_cpmessage"
+  Line 2016: "Command Description - kz_cpmessage"
     Missing (5): fi, it, lv, sv, tr
-  Line 1737: "Command Description - kz_rphidelegs"
+  Line 2029: "Command Description - kz_rphidelegs"
     Missing (5): fi, it, lv, sv, tr
-  Line 1748: "Command Description - kz_accept"
+  Line 2042: "Command Description - kz_rpcontrols"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 2048: "Command Description - kz_accept"
     Missing (6): de, fi, it, lv, sv, tr
-  Line 1758: "Command Description - kz_surrender"
+  Line 2060: "Command Description - kz_surrender"
     Missing (6): de, fi, it, lv, sv, tr
-  Line 1768: "Command Description - kz_mapinfo"
+  Line 2072: "Command Description - kz_mapinfo"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 1777: "Command Description - kz_tier"
+  Line 2083: "Command Description - kz_tier"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 1786: "Command Description - kz_modernperfstats"
+  Line 2094: "Command Description - kz_modernperfstats"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 1795: "Command Description - kz_legacyperfstats"
+  Line 2105: "Command Description - kz_legacyperfstats"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 1804: "Command Description - kz_resetperfstats"
+  Line 2116: "Command Description - kz_resetperfstats"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 1813: "Command Description - kz_fov"
+  Line 2127: "Command Description - kz_fov"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 1822: "Command Description - kz_mhud"
-    Missing (9): chi, de, es, fi, it, lv, pl, sv, tr
+  Line 2138: "Command Description - kz_mhud"
+    Missing (8): de, es, fi, it, lv, pl, sv, tr
+  Line 2148: "Command Description - kz_hudedit"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2157: "Command Description - kz_hidehud"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 2163: "Command Description - kz_exportprefs"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2171: "Command Description - kz_mapoverlay"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2179: "Command Description - kz_options"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2187: "Command Description - kz_safeguard"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2195: "Command Description - kz_pro"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2203: "Command Usage - kz_beam"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2211: "Command Usage - kz_beamoffset"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2219: "Command Usage - kz_fov"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2227: "Command Usage - kz_goto"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2235: "Command Usage - kz_help"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2243: "Command Usage - kz_panel"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2251: "Command Usage - kz_hidehud"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 2257: "Command Usage - kz_jstier"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2265: "Command Usage - kz_jstierhud"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2273: "Command Usage - kz_jstierconsole"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2281: "Command Usage - kz_jssound"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2289: "Command Usage - kz_jsbroadcast"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2297: "Command Usage - kz_jsbroadcastconsole"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2305: "Command Usage - kz_jsbroadcastsound"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2313: "Command Usage - kz_jsvolume"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2321: "Command Usage - kz_language"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2329: "Command Usage - kz_course"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2337: "Command Usage - kz_tier"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2345: "Command Usage - kz_end"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2353: "Command Usage - kz_restart"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2361: "Command Usage - kz_playercheck"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2369: "Command Usage - kz_mode"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2377: "Command Usage - kz_paintcolor"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2385: "Command Usage - kz_paintsize"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2393: "Command Usage - kz_pistol"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2401: "Command Usage - kz_rpsave"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2409: "Command Usage - kz_replay"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2417: "Command Usage - kz_rpgoto"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2425: "Command Usage - kz_rpgototick"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2433: "Command Usage - kz_rptimescale"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2441: "Command Usage - kz_replays"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2449: "Command Usage - kz_spec"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2457: "Command Usage - kz_style"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2465: "Command Usage - kz_togglestyle"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2473: "Command Usage - kz_addstyle"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2481: "Command Usage - kz_removestyle"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2489: "Command Usage - kz_modernperfstats"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2497: "Command Usage - kz_legacyperfstats"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2505: "Command Usage - kz_comparelevel"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2513: "Command Usage - kz_recordvolume"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2521: "Command Usage - kz_ctop"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2529: "Command Usage - kz_gctop"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2537: "Command Usage - kz_sctop"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2545: "Command Usage - kz_pb"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2553: "Command Usage - kz_spb"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2561: "Command Usage - kz_gpb"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2569: "Command Usage - kz_wr"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2577: "Command Usage - kz_sr"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2585: "Command Usage - kz_ztopwatch"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 2593: "Command Description - kz_profile"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 2599: "Command Usage - kz_profile"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 2605: "Command Description - kz_jstop"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 2611: "Command Usage - kz_jstop"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 2617: "Command Description - kz_top"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 2623: "Command Usage - kz_top"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
 
-cs2kz-common.phrases.txt
+translations/cs2kz-common.phrases.txt
 ----------------------------------------------------------------------
   Line 3: "No Steam Authentication Warning"
     Missing (1): it
-  Line 18: "No Prime Warning"
+  Line 20: "No Prime Warning"
     Missing (2): it, tr
-  Line 32: "Player Authenticated (Steam)"
+  Line 36: "Player Authenticated (Steam)"
     Missing (1): it
-  Line 48: "Player Not Authenticated (Steam)"
+  Line 54: "Player Not Authenticated (Steam)"
     Missing (1): it
-  Line 81: "Command Cooldown"
+  Line 91: "Command Cooldown"
     Missing (4): fi, it, lv, tr
-  Line 93: "Command Cooldown (Time Remaining)"
-    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, ua
-  Line 98: "Beta Join Warning"
+  Line 105: "Not In Control"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 111: "Away Restored"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 117: "Away Restored (Paused)"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 123: "Command Cooldown (Time Remaining)"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 133: "Beta Join Warning"
     Missing (7): de, fi, it, lv, pl, sv, tr
+  Line 144: "Picker - No Players"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 150: "Picker - Player Left"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
 
-cs2kz-course.phrases.txt
+translations/cs2kz-course.phrases.txt
 ----------------------------------------------------------------------
   Line 3: "No Current Course"
     Missing (1): it
-  Line 18: "Current Course"
+  Line 20: "Current Course"
     Missing (1): it
-  Line 34: "Course List Header"
+  Line 38: "Course List Header"
     Missing (1): it
-  Line 50: "Map Info - No API Connection (Short)"
+  Line 56: "Map Info - No API Connection (Short)"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 59: "Map Info - No API Connection"
+  Line 67: "Map Info - No API Connection"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 68: "Map Info - No API Map Data (Short)"
+  Line 78: "Map Info - No API Map Data (Short)"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 77: "Map Info - No API Map Data"
+  Line 89: "Map Info - No API Map Data"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 86: "Map Info - Check Console"
+  Line 100: "Map Info - Check Console"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 95: "Map Info - Map In Testing"
+  Line 111: "Map Info - Map In Testing"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 105: "Map Info - Map Info Header"
+  Line 123: "Map Info - Map Info Header"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 115: "Map Info - Mappers"
+  Line 135: "Map Info - Mappers"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 125: "Map Info - State"
+  Line 147: "Map Info - State"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 135: "Map Info - Description"
+  Line 159: "Map Info - Description"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 145: "Map Info - Invalid"
+  Line 171: "Map Info - Invalid"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 154: "Map Info - In Testing"
+  Line 182: "Map Info - In Testing"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 163: "Map Info - Approved"
+  Line 193: "Map Info - Approved"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 173: "Course Info - Unranked"
+  Line 205: "Course Info - Unranked"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 182: "Course Info - Pending"
+  Line 216: "Course Info - Pending"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 191: "Course Info - Ranked"
+  Line 227: "Course Info - Ranked"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 200: "Courses - Table Name"
+  Line 238: "Courses - Table Name"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 209: "Course Info Header - Name"
+  Line 249: "Courses - Hint"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 256: "Courses - Ranked"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 262: "Courses - Unranked"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 268: "Courses - Made By"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 274: "Courses - Description"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 280: "Courses - State Approved"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 286: "Courses - State Invalid"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 292: "Courses - Workshop"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 299: "Courses - Workshop Approved"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 306: "Course Info Header - Name"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 218: "Course Info Header - Mappers"
+  Line 317: "Course Info Header - Mappers"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 227: "Course Info Header - Tier (Vanilla)"
+  Line 328: "Course Info Header - Tier (Vanilla)"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 236: "Course Info Header - Tier (Classic)"
+  Line 339: "Course Info Header - Tier (Classic)"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 245: "Course Info Header - State (Vanilla)"
+  Line 350: "Course Info Header - State (Vanilla)"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 254: "Course Info Header - State (Classic)"
+  Line 361: "Course Info Header - State (Classic)"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 264: "Course Data Unavailable"
+  Line 373: "Course Data Unavailable"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 275: "Tier Info"
+  Line 386: "Tier Info"
     Missing (7): de, fi, it, lv, pl, sv, tr
 
-cs2kz-fov.phrases.txt
+translations/cs2kz-fov.phrases.txt
 ----------------------------------------------------------------------
   Line 3: "FOV - Show"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 13: "Error Message (Invalid FOV)"
+  Line 15: "Error Message (Invalid FOV)"
     Missing (7): de, fi, it, lv, pl, sv, tr
 
-cs2kz-hud.phrases.txt
+translations/cs2kz-goto.phrases.txt
 ----------------------------------------------------------------------
-  Line 252: "HUD Option - Compact Panel - Enable"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 260: "HUD Option - Compact Panel - Disable"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 268: "Panel Command Usage"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 277: "MHUD - Speed Enabled"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 285: "MHUD - Speed Disabled"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 293: "MHUD - Prespeed Enabled"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 301: "MHUD - Prespeed Disabled"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 309: "MHUD - Timer Enabled"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 317: "MHUD - Timer Disabled"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 325: "MHUD - Timer Detail Enabled"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 333: "MHUD - Timer Detail Disabled"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 341: "MHUD - Keys Enabled"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 349: "MHUD - Keys Disabled"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 357: "MHUD - Keys Overlap Enabled"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 365: "MHUD - Keys Overlap Disabled"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 373: "MHUD - Speed Offset Set"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 382: "MHUD - Speed Offset Usage"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 391: "MHUD - Speed Scale Set"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 400: "MHUD - Speed Scale Usage"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 409: "MHUD - Speed Color Set"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 418: "MHUD - Speed Color Usage"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 426: "MHUD - Speed CJ Color Set"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 435: "MHUD - Speed CJ Color Usage"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 443: "MHUD - Speed Reset"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 451: "MHUD - Prespeed Offset Set"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 460: "MHUD - Prespeed Offset Usage"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 469: "MHUD - Prespeed Scale Set"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 478: "MHUD - Prespeed Scale Usage"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 487: "MHUD - Prespeed Color Set"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 496: "MHUD - Prespeed Color Usage"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 504: "MHUD - Prespeed Perf Color Set"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 513: "MHUD - Prespeed Perf Color Usage"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 521: "MHUD - Prespeed Jumpbug Color Set"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 530: "MHUD - Prespeed Jumpbug Color Usage"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 538: "MHUD - Prespeed Reset"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 546: "MHUD - Timer Offset Set"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 555: "MHUD - Timer Offset Usage"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 564: "MHUD - Timer Scale Set"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 573: "MHUD - Timer Scale Usage"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 582: "MHUD - Timer TP Color Set"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 591: "MHUD - Timer TP Color Usage"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 599: "MHUD - Timer Pro Color Set"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 608: "MHUD - Timer Pro Color Usage"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 616: "MHUD - Timer Paused Color Set"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 625: "MHUD - Timer Paused Color Usage"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 633: "MHUD - Timer Stopped Color Set"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 642: "MHUD - Timer Stopped Color Usage"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 650: "MHUD - Timer Reset"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 658: "MHUD - Keys Offset Set"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 667: "MHUD - Keys Offset Usage"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 676: "MHUD - Keys Scale Set"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 685: "MHUD - Keys Scale Usage"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 694: "MHUD - Keys Color Set"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 703: "MHUD - Keys Color Usage"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 711: "MHUD - Keys Overlap Color Set"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 720: "MHUD - Keys Overlap Color Usage"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 728: "MHUD - Keys Reset"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 736: "MHUD - Unavailable"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 744: "MHUD - Usage"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 752: "MHUD - Speed Usage"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 760: "MHUD - Prespeed Usage"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 768: "MHUD - Timer Usage"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 776: "MHUD - Keys Usage"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 784: "MHUD - Font Usage"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 793: "MHUD - Font"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 802: "MHUD - Set Font"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 811: "MHUD - Outline Enabled"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 819: "MHUD - Outline Disabled"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
+  Line 77: "Goto - Picker Title"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
 
-cs2kz-jumpstats.phrases.txt
+translations/cs2kz-help.phrases.txt
 ----------------------------------------------------------------------
-  Line 212: "Width (Short)"
-    Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 479: "Player gravity scale changed"
-    Missing (3): fi, it, tr
-  Line 556: "Disabled By Map"
-    Missing (3): fi, it, tr
-  Line 635: "Jumpstats Option - Tier Hint"
-    Missing (4): fi, it, lv, tr
-  Line 696: "Jumpstats Option - Jumpstats Minimum Console Broadcast Tier - Disabled"
-    Missing (5): fi, it, lv, sv, tr
-  Line 707: "Jumpstats Option - Jumpstats Minimum Console Broadcast Tier - Response"
-    Missing (5): fi, it, lv, sv, tr
-  Line 807: "Jumpstats Report - Chat Summary (Simple)"
-    Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 818: "Jumpstats Report - Chat Summary"
-    Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 848: "Jumpstats Report - Console Failstat Summary"
-    Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 859: "Jumpstat Report - Console Details 1"
-    Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 871: "Jumpstat Report - Console Segment - Edge"
-    Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 881: "Jumpstat Report - Console Segment - Block"
-    Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 891: "Jumpstat Report - Console Segment - Miss"
-    Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 901: "Jumpstat Report - Console Segment - Landing Edge"
-    Missing (9): chi, de, es, fi, it, lv, pl, sv, tr
-  Line 909: "Jumpstats Report - Chat Segment - Edge"
-    Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 919: "Jumpstats Report - Chat Segment - Deviation"
-    Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 929: "Jumpstats Report - Chat Segment - Offset"
-    Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 939: "Jumpstats Report - Chat Segment - Miss"
-    Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 949: "Jumpstat Report - Console Details 2"
-    Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 960: "Jumpstat Report - Console Graph - Strafe Keys"
-    Missing (9): chi, de, es, fi, it, lv, pl, sv, tr
-  Line 967: "Jumpstat Report - Console Graph - Mouse Movement"
-    Missing (9): chi, de, es, fi, it, lv, pl, sv, tr
-  Line 974: "Jumpstat Report - Console Graph - Left"
-    Missing (9): chi, de, es, fi, it, lv, pl, sv, tr
-  Line 982: "Jumpstat Report - Console Graph - Right"
-    Missing (9): chi, de, es, fi, it, lv, pl, sv, tr
-  Line 990: "Jumpstats Option - Jumpstats Minimum Tier - Disabled"
-    Missing (4): fi, it, lv, tr
-  Line 1002: "Jumpstats Option - Jumpstats Minimum Tier - Response"
-    Missing (4): fi, it, lv, tr
-  Line 1015: "Jumpstats Option - Jumpstats Minimum Console Tier - Disabled"
-    Missing (4): fi, it, lv, tr
-  Line 1027: "Jumpstats Option - Jumpstats Minimum Console Tier - Response"
-    Missing (4): fi, it, lv, tr
-  Line 1040: "Jumpstats Option - Jumpstats Minimum Sound Broadcast Tier - Disabled"
-    Missing (4): fi, it, lv, tr
-  Line 1052: "Jumpstats Option - Jumpstats Minimum Sound Broadcast Tier - Response"
-    Missing (4): fi, it, lv, tr
-  Line 1065: "Jumpstats Option - Jumpstats Volume - Current"
-    Missing (5): fi, it, lv, sv, tr
-  Line 1077: "Jumpstats Option - Jumpstats Volume - Response"
-    Missing (4): fi, it, lv, tr
-  Line 1090: "Jumpstats Option - Extended Chat Stats - Enable"
-    Missing (4): fi, it, lv, tr
-  Line 1102: "Jumpstats Option - Extended Chat Stats - Disable"
-    Missing (4): fi, it, lv, tr
-  Line 1114: "Jumpstats Option - Jumpstats Reporting - Enable"
-    Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 1123: "Jumpstats Option - Jumpstats Reporting - Disable"
-    Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 1132: "Jumpstats Option - Failstats Chat Reporting - Enable"
-    Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 1141: "Jumpstats Option - Failstats Chat Reporting - Disable"
-    Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 1150: "Jumpstats Option - Failstats Console Reporting - Enable"
-    Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 1159: "Jumpstats Option - Failstats Console Reporting - Disable"
-    Missing (7): de, fi, it, lv, pl, sv, tr
+  Line 4: "Help - Title"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 12: "Help - Hint"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 20: "Help - Usage"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 29: "Help - Category - Checkpoint"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 37: "Help - Category - Record"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 45: "Help - Category - Jumpstats"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 53: "Help - Category - Measure"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 61: "Help - Category - ModeStyle"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 69: "Help - Category - Preference"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 77: "Help - Category - Racing"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 85: "Help - Category - Replay"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 93: "Help - Category - Saveloc"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 101: "Help - Category - Spec"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 109: "Help - Category - Status"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 117: "Help - Category - Timer"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 125: "Help - Category - Player"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 133: "Help - Category - Global"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 141: "Help - Category - Misc"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 149: "Help - Category - Map"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 157: "Help - Category - HUD"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
 
-cs2kz-language.phrases.txt
+translations/cs2kz-hud.phrases.txt
 ----------------------------------------------------------------------
-  Line 22: "Menu Hint"
+  Line 21: "HUD - Perf Full"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 30: "HUD - Perf Short"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 39: "HUD - Crouch Jump Full"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 48: "HUD - Crouch Jump Short"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 57: "HUD - Jumpbug Full"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 66: "HUD - Jumpbug Short"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 297: "HUD Option - Hide HUD - Enable"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 304: "HUD Option - Hide HUD - Disable"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 311: "HideHUD Command Usage"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 353: "HUD Option - Compact Panel - Enable"
+    Missing (8): de, es, fi, it, lv, pl, sv, tr
+  Line 363: "HUD Option - Compact Panel - Disable"
+    Missing (8): de, es, fi, it, lv, pl, sv, tr
+  Line 373: "Panel Command Usage"
+    Missing (8): de, es, fi, it, lv, pl, sv, tr
+  Line 383: "Fonts - Help (Chat)"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 392: "Fonts - Help (Console)"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 406: "HUD Edit - Pick Hint"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 414: "HUD Edit - Place"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 422: "HUD Edit - Cancel"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 430: "HUD Edit - Default"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 438: "HUD Edit - Free Move"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 446: "HUD Edit - Done"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 454: "HUD Edit - Unavailable"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 462: "HUD - Release Text"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 472: "HUD - Course Global"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 480: "HUD - Course Non Global"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 488: "HUD - Course Line"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 498: "HUD - Course Tier"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 508: "HUD - Course Pill Split"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 517: "HUD - Course Pill Checkpoint"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 526: "HUD - Course Pill Stage"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 535: "HUD - Course Pill Info"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 545: "HUD - Compare Server PB"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 553: "HUD - Compare Global PB"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 561: "HUD - Compare SR"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 569: "HUD - Compare WR"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 577: "HUD - Compare Pro"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 587: "HUD - Course Stages"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 595: "HUD - Course Checkpoints"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 603: "HUD - Course Splits"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 611: "HUD - Course Progress"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 621: "HUD - Course Route"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 627: "HUD - Course All"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 635: "HUD - Course Pro"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 643: "HUD - Course Badge TP"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 651: "HUD - Course Badge Pro"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 659: "HUD - Course By"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 668: "HUD - Course Gap"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 678: "HUD - Course No Records"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 686: "HUD - Course Ranked"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 694: "HUD - Course Pending"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 702: "HUD - Course Unranked"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+
+translations/cs2kz-jumpstats.phrases.txt
+----------------------------------------------------------------------
+  Line 238: "Width (Short)"
+    Missing (8): de, es, fi, it, lv, pl, sv, tr
+  Line 430: "Long Jump"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 438: "Bunnyhop"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 446: "Multi Bunnyhop"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 454: "Weird Jump"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 462: "Ladder Jump"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 470: "Ladderhop"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 478: "Jumpbug"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 486: "Fall"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 494: "Unknown Jump"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 502: "Invalid Jump"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 511: "Deviation (Short)"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 519: "Miss"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 527: "Release (Short)"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 537: "Jumpstats HUD - Distance"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 547: "Jumpstats HUD - Failstat"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 557: "Jumpstats HUD - Release"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 565: "Jumpstats HUD - History Info"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 686: "Player gravity scale changed"
     Missing (3): fi, it, tr
-  Line 37: "Language Change - Manual Menu Change Required"
+  Line 773: "Disabled By Map"
+    Missing (3): fi, it, tr
+  Line 862: "Jumpstats Option - Tier Hint"
+    Missing (4): fi, it, lv, tr
+  Line 931: "Jumpstats Option - Jumpstats Minimum Console Broadcast Tier - Disabled"
+    Missing (5): fi, it, lv, sv, tr
+  Line 944: "Jumpstats Option - Jumpstats Minimum Console Broadcast Tier - Response"
+    Missing (5): fi, it, lv, sv, tr
+  Line 1056: "Jumpstats Report - Chat Header"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1066: "Jumpstats Report - Chat Segment"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1096: "Jumpstats Report - Console Failstat Summary"
+    Missing (7): de, fi, it, lv, pl, sv, tr
+  Line 1109: "Jumpstat Report - Console Details 1"
+    Missing (7): de, fi, it, lv, pl, sv, tr
+  Line 1123: "Jumpstat Report - Console Segment - Edge"
+    Missing (7): de, fi, it, lv, pl, sv, tr
+  Line 1135: "Jumpstat Report - Console Segment - Block"
+    Missing (7): de, fi, it, lv, pl, sv, tr
+  Line 1147: "Jumpstat Report - Console Segment - Miss"
+    Missing (7): de, fi, it, lv, pl, sv, tr
+  Line 1159: "Jumpstat Report - Console Segment - Landing Edge"
+    Missing (8): de, es, fi, it, lv, pl, sv, tr
+  Line 1170: "Jumpstat Report - Console Details 2"
+    Missing (7): de, fi, it, lv, pl, sv, tr
+  Line 1183: "Jumpstat Report - Console Graph - Strafe Keys"
+    Missing (8): de, es, fi, it, lv, pl, sv, tr
+  Line 1193: "Jumpstat Report - Console Graph - Mouse Movement"
+    Missing (8): de, es, fi, it, lv, pl, sv, tr
+  Line 1203: "Jumpstat Report - Console Graph - Left"
+    Missing (8): de, es, fi, it, lv, pl, sv, tr
+  Line 1214: "Jumpstat Report - Console Graph - Right"
+    Missing (8): de, es, fi, it, lv, pl, sv, tr
+  Line 1225: "Jumpstats Option - Jumpstats Minimum Tier - Disabled"
+    Missing (4): fi, it, lv, tr
+  Line 1239: "Jumpstats Option - Jumpstats Minimum Tier - Response"
+    Missing (4): fi, it, lv, tr
+  Line 1254: "Jumpstats Option - Jumpstats Minimum HUD Tier - Disabled"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1262: "Jumpstats Option - Jumpstats Minimum HUD Tier - Response"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1271: "Jumpstats Option - Jumpstats Minimum Console Tier - Disabled"
+    Missing (4): fi, it, lv, tr
+  Line 1285: "Jumpstats Option - Jumpstats Minimum Console Tier - Response"
+    Missing (4): fi, it, lv, tr
+  Line 1300: "Jumpstats Option - Jumpstats Minimum Sound Broadcast Tier - Disabled"
+    Missing (4): fi, it, lv, tr
+  Line 1314: "Jumpstats Option - Jumpstats Minimum Sound Broadcast Tier - Response"
+    Missing (4): fi, it, lv, tr
+  Line 1329: "Jumpstats Option - Jumpstats Volume - Current"
+    Missing (5): fi, it, lv, sv, tr
+  Line 1343: "Jumpstats Option - Jumpstats Volume - Response"
+    Missing (4): fi, it, lv, tr
+  Line 1358: "Jumpstats Option - Extended Chat Stats - Enable"
+    Missing (4): fi, it, lv, tr
+  Line 1372: "Jumpstats Option - Extended Chat Stats - Disable"
+    Missing (4): fi, it, lv, tr
+  Line 1386: "Jumpstats Option - Jumpstats Reporting - Enable"
+    Missing (7): de, fi, it, lv, pl, sv, tr
+  Line 1397: "Jumpstats Option - Jumpstats Reporting - Disable"
+    Missing (7): de, fi, it, lv, pl, sv, tr
+  Line 1408: "Jumpstats Option - Failstats Chat Reporting - Enable"
+    Missing (7): de, fi, it, lv, pl, sv, tr
+  Line 1419: "Jumpstats Option - Failstats Chat Reporting - Disable"
+    Missing (7): de, fi, it, lv, pl, sv, tr
+  Line 1430: "Jumpstats Option - Failstats Console Reporting - Enable"
+    Missing (7): de, fi, it, lv, pl, sv, tr
+  Line 1441: "Jumpstats Option - Failstats Console Reporting - Disable"
+    Missing (7): de, fi, it, lv, pl, sv, tr
+  Line 1453: "Jump Top - Window Title"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 1459: "Jump Top - Sync"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 1465: "Jump Top - Pre"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 1471: "Jump Top - Max"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 1477: "Jump Top - Airtime"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 1483: "Jump Top - Window None"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 1489: "Jump Top - Window Unavailable"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 1495: "Jump Top - Unavailable"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 1501: "Jump Top - Check Console"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 1507: "Jump Top - Table Title"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 1514: "Jumpstats - Personal Best"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 1522: "Jumpstats - Personal Best Block"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+
+translations/cs2kz-language.phrases.txt
+----------------------------------------------------------------------
+  Line 24: "Language Command Usage"
+    Missing (10): chi, de, es, fi, it, ko, lv, pl, sv, tr
+  Line 33: "Menu Hint"
+    Missing (3): fi, it, tr
+  Line 50: "Language Change - Manual Menu Change Required"
     Missing (3): fi, it, tr
 
-cs2kz-measure.phrases.txt
+translations/cs2kz-measure.phrases.txt
 ----------------------------------------------------------------------
   Line 3: "Measure - Non Solid Position"
     Missing (4): fi, it, lv, tr
-  Line 15: "Measure - Start Position Set"
+  Line 17: "Measure - Start Position Set"
     Missing (4): fi, it, lv, tr
-  Line 27: "Measure - Points Not Set"
+  Line 31: "Measure - Points Not Set"
     Missing (4): fi, it, lv, tr
-  Line 39: "Measure - Blocks Not Aligned"
+  Line 45: "Measure - Blocks Not Aligned"
     Missing (4): fi, it, lv, tr
-  Line 51: "Measure - Start Position Timeout"
+  Line 59: "Measure - Start Position Timeout"
     Missing (4): fi, it, lv, tr
-  Line 63: "Measure - Result"
+  Line 73: "Measure - Result"
     Missing (4): fi, it, lv, tr
-  Line 77: "Measure - Block Result"
+  Line 89: "Measure - Block Result"
     Missing (4): fi, it, lv, tr
 
-cs2kz-paint.phrases.txt
+translations/cs2kz-menu.phrases.txt
+----------------------------------------------------------------------
+  Line 4: "Menu - Title Options"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 13: "Menu - HUD"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 22: "Menu - On"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 31: "Menu - Off"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 40: "Menu - Panel Sub"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 49: "Menu - Panel"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 58: "Menu - Compact"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 67: "Menu - Mimic Spec"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 76: "Menu - Mimic Spec Sub"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 85: "Menu - Game HUD"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 94: "Menu - Game HUD All"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 103: "Menu - Game HUD All Sub"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 112: "Menu - Game HUD Spectators Sub"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 121: "Menu - Game HUD Crosshair"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 130: "Menu - Game HUD Weapons"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 139: "Menu - Game HUD Notices"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 148: "Menu - Game HUD Voice"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 157: "Menu - Compact Sub"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 166: "Menu - Outline"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 175: "Menu - Font"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 184: "Menu - Font Local Note"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 193: "Menu - Enabled"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 202: "Menu - Position"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 211: "Menu - Size"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 220: "Menu - Reset"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 229: "Menu - Timer"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 238: "Menu - Prespeed"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 247: "Menu - Keys"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 256: "Menu - Timer Detail"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 265: "Menu - Align"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 274: "Menu - Align Left"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 283: "Menu - Align Center"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 292: "Menu - Align Right"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 301: "Menu - Timer State"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 310: "Menu - Affect Legacy Sub"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 319: "Menu - Decimal"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 328: "Menu - Border"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 337: "Menu - Border None"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 346: "Menu - Border Sub"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 355: "Menu - Prespeed Show"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 364: "Menu - Prespeed Show Sub"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 373: "Menu - Prespeed Show Brief"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 382: "Menu - Prespeed Show Jump Only"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 391: "Menu - Prespeed Show Always"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 400: "Menu - Indicators"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 409: "Menu - Ind Perf"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 418: "Menu - Ind Perf Position"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 427: "Menu - Ind Perf Align"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 436: "Menu - Ind Perf Size"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 445: "Menu - Ind Perf Font"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 454: "Menu - Ind Perf Outline"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 463: "Menu - Ind Perf Opacity"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 472: "Menu - Ind Perf Color"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 481: "Menu - Ind Perf Acronym"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 490: "Menu - Ind CJ"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 499: "Menu - Ind CJ Position"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 508: "Menu - Ind CJ Align"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 517: "Menu - Ind CJ Size"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 526: "Menu - Ind CJ Font"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 535: "Menu - Ind CJ Outline"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 544: "Menu - Ind CJ Opacity"
+    Missing (10): de, es, fi, it, ko, lv, pl, ru, sv, tr
+  Line 552: "Menu - Ind CJ Color"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 561: "Menu - Ind CJ Acronym"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 570: "Menu - Ind JB"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 579: "Menu - Ind JB Position"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 588: "Menu - Ind JB Align"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 597: "Menu - Ind JB Size"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 606: "Menu - Ind JB Font"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 615: "Menu - Ind JB Outline"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 624: "Menu - Ind JB Opacity"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 633: "Menu - Ind JB Color"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 642: "Menu - Ind JB Acronym"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 651: "Menu - Keys Overlap Sub"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 660: "Menu - Keys Overlap"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 669: "Menu - Keys Overlap Axis"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 678: "Menu - Keys Overlap Axis Sub"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 687: "Menu - Color Base"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 696: "Menu - Color CJ"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 705: "Menu - Color Perf"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 714: "Menu - Color Crouch Perf"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 723: "Menu - Color Jumpbug"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 732: "Menu - Color Deadstrafe"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 738: "Menu - Deadstrafe"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 744: "Menu - Deadstrafe Sub"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 750: "Menu - Color Pro"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 759: "Menu - Color TP"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 768: "Menu - Color Paused"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 777: "Menu - Color Stopped"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 786: "Menu - Misc"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 795: "Menu - General"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 804: "Menu - Menu"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 813: "Menu - Style"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 822: "Menu - Style Layout"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 831: "Menu - Style Legacy"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 840: "Menu - Checkpoint"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 849: "Menu - Reset All"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 858: "Menu - Keys Unpressed"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 867: "Menu - Keys Unpressed Show"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 876: "Menu - Keys Unpressed Hide"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 885: "Menu - Keys Unpressed Underscore"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 894: "Menu - Keys Letters"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 903: "Menu - Keys Jump Count"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 912: "Menu - Keys Jump Count Sub"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 921: "Menu - Keys Square"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 930: "Menu - Keys Border"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 939: "Menu - Keys Fill"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 948: "Menu - Opacity"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 957: "Menu - Text Opacity"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 966: "Menu - Background Opacity"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 975: "Menu - Keys Glow Fill Sub"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 984: "Menu - Keys Glow"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 993: "Menu - Sounds"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1002: "Menu - Popup Shift"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1011: "Menu - Popup Shift Sub"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1020: "Menu - Color"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1029: "Menu - Color Overlap"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1038: "Menu - Color Pressed"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1047: "Menu - Color Overlap Glow"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1056: "Menu - Mode"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1065: "Menu - Pistol"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1074: "Menu - Beam Offset"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1083: "Menu - Beam Offset Sub"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1092: "Menu - Styles"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1101: "Menu - Lang en"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1110: "Menu - Lang ar"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1119: "Menu - Lang pt"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1128: "Menu - Lang bg"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1137: "Menu - Lang cze"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1146: "Menu - Lang da"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1155: "Menu - Lang nl"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1164: "Menu - Lang fi"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1173: "Menu - Lang fr"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1182: "Menu - Lang de"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1191: "Menu - Lang el"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1200: "Menu - Lang he"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1209: "Menu - Lang hu"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1218: "Menu - Lang it"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1227: "Menu - Lang jp"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1236: "Menu - Lang ko"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1245: "Menu - Lang lv"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1254: "Menu - Lang lt"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1263: "Menu - Lang no"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1272: "Menu - Lang pl"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1281: "Menu - Lang pt_p"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1290: "Menu - Lang ro"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1299: "Menu - Lang ru"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1308: "Menu - Lang chi"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1317: "Menu - Lang sk"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1326: "Menu - Lang es"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1335: "Menu - Lang sv"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1344: "Menu - Lang zho"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1353: "Menu - Lang th"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1362: "Menu - Lang tr"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1371: "Menu - Lang ua"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1380: "Menu - Lang vi"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1389: "Menu - Language"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1398: "Menu - Beam"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1407: "Menu - Beam None"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1416: "Menu - Beam Ground"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1425: "Menu - Beam Feet"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1434: "Menu - FOV"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1443: "Menu - Record Volume Sub"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1452: "Menu - JS Volume Sub"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1461: "Menu - Record Volume"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1470: "Menu - JS Volume"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1479: "Menu - Timer Category"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1488: "Menu - Map Overlay Sub"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1497: "Menu - Map Overlay"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1506: "Menu - Spectate Pause"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 1512: "Menu - Spectate Pause Sub"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 1518: "Menu - Spectate Resume"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 1524: "Menu - Spectate Resume Sub"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 1530: "Menu - Timer Stop Sound"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1539: "Menu - Safeguard Sub"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1548: "Menu - Safeguard"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1557: "Menu - Safeguard Off"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1566: "Menu - Safeguard Nub"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1575: "Menu - Safeguard Pro"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1584: "Menu - Compare Sub"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1593: "Menu - Compare"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1602: "Menu - Compare None"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1611: "Menu - Compare Local PB"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1620: "Menu - Compare Global PB"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1629: "Menu - Compare Server Record"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1638: "Menu - Compare World Record"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1647: "Menu - Jumpstats"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1656: "Menu - JS Reporting"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1665: "Menu - JS Report Type"
+    Missing (7): es, fi, it, ko, lv, sv, tr
+  Line 1676: "Menu - JS Report Type Sub"
+    Missing (7): es, fi, it, ko, lv, sv, tr
+  Line 1687: "Menu - JS Report Type HUD"
+    Missing (7): es, fi, it, ko, lv, sv, tr
+  Line 1698: "Menu - JS Report Type Chat"
+    Missing (7): es, fi, it, ko, lv, sv, tr
+  Line 1709: "Menu - JS Report Type Both"
+    Missing (7): es, fi, it, ko, lv, sv, tr
+  Line 1720: "Menu - JS Always Sub"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1729: "Menu - JS Always"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1738: "Menu - JS Extended Stats"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1747: "Menu - JS Failstats"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1756: "Menu - JS Failstats Console"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1765: "Menu - JS Min Tier"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1774: "Menu - JS Min Tier HUD"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1783: "Menu - JS Min Tier Console"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1792: "Menu - JS Sound Min Tier"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1801: "Menu - JS Broadcast Min Tier"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1810: "Menu - JS Broadcast Min Tier Console"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1819: "Menu - JS Broadcast Sound Min Tier"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1828: "Menu - Tier None"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1837: "Menu - Tier Meh"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1846: "Menu - Tier Impressive"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1855: "Menu - Tier Perfect"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1864: "Menu - Tier Godlike"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1873: "Menu - Tier Ownage"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1882: "Menu - Tier Wrecker"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1891: "Menu - Checkpoints"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1900: "Menu - Checkpoint Message"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1909: "Menu - Checkpoint Sound"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1918: "Menu - Teleport Sound"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1927: "Menu - Paint"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1936: "Menu - Paint Color Sub"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1945: "Menu - Show All Paint"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1954: "Menu - Hide Other Players"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1963: "Menu - Hide Weapon"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1972: "Menu - Hide Legs"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1981: "Menu - Show Tips"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1990: "Menu - Export Prefs"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 1999: "Prefs - Export Header"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2008: "Prefs - Export Launch Option"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2017: "Prefs - Export Stamp Note"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2026: "Prefs - Export Footer"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2035: "Prefs - Exported"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2045: "Prefs - Imported"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2055: "Menu - Unavailable"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2064: "Menu - Move Elements"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2073: "Menu - Move Elements Sub"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2082: "Menu - Move With Mouse"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2091: "Menu - Screen Aspect"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2100: "Menu - Screen Aspect Sub"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2109: "Menu - JS Compact"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2118: "Menu - JS Compact Sub"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2127: "Menu - JS History"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2136: "Menu - JS History Sub"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2145: "Menu - JS History Below"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2154: "Menu - JS History Below Sub"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2163: "Menu - JS Duration"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2172: "Menu - JS Duration Sub"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2181: "Menu - JS Field Block"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2190: "Menu - JS Field Strafes"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2199: "Menu - JS Field Sync"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2208: "Menu - JS Field Pre Max"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2217: "Menu - JS Field Height"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2226: "Menu - JS Field Air Time"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2235: "Menu - JS Field Width"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2244: "Menu - JS Field Gain Efficiency"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2253: "Menu - JS Field Air Path"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2262: "Menu - JS Field Bad Angles"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2271: "Menu - JS Field Release"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2280: "Menu - JS Field Offset"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2289: "Menu - JS Field Edge"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2298: "Menu - JS Field Deviation"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2307: "Menu - JS Field Miss"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2316: "Menu - JS Fields"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2325: "Menu - JS Field Order"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2334: "Menu - JS Field Order Sub"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2343: "Menu - JS Field Extended Sub"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2352: "Menu - JS Extended Stats Sub"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2361: "Menu - Course Info"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2370: "Menu - W Release"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2379: "Menu - Course Show Map"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2388: "Menu - Course Show Pro"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2397: "Menu - Course Show Pro Sub"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2406: "Menu - Course Show Splits"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2415: "Menu - Course Show Splits Sub"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2424: "Menu - Color Early"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2433: "Menu - Color Perfect"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2442: "Menu - Color Late"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2451: "Menu - Course Show Progress"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2460: "Menu - Course Show Progress Sub"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2469: "Menu - Course Show Route"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 2475: "Menu - Course Show Route Sub"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 2481: "Menu - Course Show Route Label"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 2487: "Menu - Course Show Records"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2496: "Menu - Course Show Records Sub"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 2505: "Menu - Race"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 2511: "Menu - Race Time Left"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 2517: "Menu - Race Time Left Sub"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 2523: "Menu - Race PB"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 2529: "Menu - Race PB Sub"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+
+translations/cs2kz-paint.phrases.txt
 ----------------------------------------------------------------------
   Line 3: "Paint Color Command Usage"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 11: "Current Paint Color"
+  Line 13: "Current Paint Color"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 20: "Paint Color Set"
+  Line 24: "Paint Color Set"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 29: "Paint Color RGB Set"
+  Line 35: "Paint Color RGB Set"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 38: "Paint Size Command Usage"
+  Line 46: "Paint Size Command Usage"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 46: "Current Paint Size"
+  Line 56: "Current Paint Size"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 55: "Paint Size Set"
+  Line 67: "Paint Size Set"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 64: "Paint Toggle Enabled"
+  Line 78: "Paint Toggle Enabled"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 72: "Paint Toggle Disabled"
+  Line 88: "Paint Toggle Disabled"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 80: "Show Paint Enabled"
+  Line 98: "Show Paint Enabled"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 88: "Show Paint Disabled"
+  Line 108: "Show Paint Disabled"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
 
-cs2kz-pistol.phrases.txt
+translations/cs2kz-pistol.phrases.txt
 ----------------------------------------------------------------------
   Line 3: "Pistol Command Usage"
     Missing (4): fi, it, lv, tr
-  Line 15: "Pistol Disabled"
+  Line 17: "Pistol Disabled"
     Missing (4): fi, it, lv, tr
-  Line 27: "Pistol Changed"
+  Line 31: "Pistol Changed"
     Missing (4): fi, it, lv, tr
-  Line 40: "Pistol Unknown"
+  Line 46: "Pistol Unknown"
     Missing (4): fi, it, lv, tr
 
-cs2kz-quiet.phrases.txt
+translations/cs2kz-profile.phrases.txt
 ----------------------------------------------------------------------
-  Line 99: "Quiet Option - Auto Hide Weapon - Enable"
-    Missing (4): fi, it, lv, tr
-  Line 111: "Quiet Option - Auto Hide Weapon - Disable"
-    Missing (4): fi, it, lv, tr
+  Line 3: "Profile - Joined On"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 9: "Profile - Global Rank"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 15: "Profile - Rating"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 21: "Profile - Runs"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 27: "Profile - Map"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 33: "Profile - Course"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 39: "Profile - Tier"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 45: "Profile - Pro Tier"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 51: "Profile - Overall Rank"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 57: "Profile - Pro Rank"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 63: "Profile - Not Found"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 69: "Profile - Failed"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 75: "Profile - Copy Steam ID"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 81: "Profile - Steam ID"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 88: "Profile - Unavailable"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 94: "Profile - Window Unavailable"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 100: "Leaderboard - Window Title"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 106: "Leaderboard - Rating"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 112: "Leaderboard - Title"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 118: "Leaderboard - Window Failed"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 124: "Leaderboard - Window None"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 130: "Leaderboard - Unavailable"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 136: "Leaderboard - Window Unavailable"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
 
-cs2kz-racing.phrases.txt
+translations/cs2kz-quiet.phrases.txt
+----------------------------------------------------------------------
+  Line 111: "Quiet Option - Auto Hide Weapon - Enable"
+    Missing (4): fi, it, lv, tr
+  Line 125: "Quiet Option - Auto Hide Weapon - Disable"
+    Missing (4): fi, it, lv, tr
+  Line 139: "Quiet - Stopped Sounds"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+
+translations/cs2kz-racing.phrases.txt
 ----------------------------------------------------------------------
   Line 3: "Racing - Race Countdown"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 14: "Racing - Player Disconnect"
+  Line 16: "Racing - Player Disconnect"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 25: "Racing - Player Surrender"
+  Line 29: "Racing - Player Surrender"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 36: "Racing - Player Finish (1 Teleport)"
+  Line 42: "Racing - Player Finish (1 Teleport)"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 47: "Racing - Player Finish (2+ Teleports)"
+  Line 55: "Racing - Player Finish (2+ Teleports)"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 58: "Racing - Player Finish (PRO)"
+  Line 68: "Racing - Player Finish (PRO)"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 69: "Racing - End Results Header"
+  Line 81: "Racing - End Results Header"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 79: "Racing - End Results First Place"
+  Line 93: "Racing - End Results First Place"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 91: "Racing - End Results Last Place"
+  Line 107: "Racing - End Results Last Place"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 103: "Racing - End Results Finisher"
+  Line 121: "Racing - End Results Finisher"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 115: "Racing - End Results Non-Finisher"
+  Line 135: "Racing - End Results Non-Finisher"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 127: "Racing - No Time Limit"
+  Line 149: "Racing - End Results Points"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 157: "Racing - No Time Limit"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 137: "Racing - Time Limit"
+  Line 169: "Racing - Time Limit"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 148: "Racing - Race Info"
+  Line 182: "Racing - Race Info - No Teleport Limit"
+    Missing (7): es, fi, it, lv, sv, tr, zho
+  Line 196: "Racing - Race Info - Teleport Limit"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 161: "Racing - Race Info (Chat)"
+  Line 211: "Racing - Race Info - No Teleport Limit (Chat)"
+    Missing (7): es, fi, it, lv, sv, tr, zho
+  Line 225: "Racing - Race Info - Teleport Limit (Chat)"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 175: "Racing - Race Cancelled"
+  Line 241: "Racing - Race Cancelled"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 185: "Racing - Go!"
+  Line 253: "Racing - Go!"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 195: "Racing - Race Starting In"
+  Line 265: "Racing - Race Starting In"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 206: "Racing - Player Accepted"
+  Line 278: "Racing - Player Accepted"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 217: "Racing - Player Unregistered"
+  Line 291: "Racing - Player Unregistered"
     Missing (6): es, fi, it, lv, sv, tr
+  Line 304: "Racing HUD - Title"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 310: "Racing HUD - Course"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 316: "Racing HUD - Mode"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 322: "Racing HUD - Format"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 328: "Racing HUD - Format Fastest Time"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 334: "Racing HUD - Format First To Finish"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 340: "Racing HUD - Teleport Limit"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 346: "Racing HUD - Time Limit"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 352: "Racing HUD - Time Left"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 358: "Racing HUD - PB"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 364: "Racing HUD - None"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 370: "Racing HUD - Accepted"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 376: "Racing HUD - Join Hint"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 382: "Racing HUD - Not Joined"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 388: "Racing HUD - Running"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 394: "Racing HUD - Finished"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
 
-cs2kz-replays.phrases.txt
+translations/cs2kz-replays.phrases.txt
 ----------------------------------------------------------------------
   Line 3: "Replay - No Replay Playing"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 13: "Replay - Usage Goto"
+  Line 15: "Replay - Usage Goto"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 23: "Replay - Usage Seek"
+  Line 27: "Replay - Usage Seek"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 33: "Replay - Usage Navigation"
+  Line 39: "Replay - Usage Navigation"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 43: "Replay - Usage Goto Time"
+  Line 51: "Replay - Usage Goto Time"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 53: "Replay - Usage Goto Tick"
+  Line 63: "Replay - Usage Goto Tick"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 63: "Replay - Invalid Relative Time"
+  Line 75: "Replay - Invalid Relative Time"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 73: "Replay - Invalid Absolute Time"
+  Line 87: "Replay - Invalid Absolute Time"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 83: "Replay - Invalid Tick Number"
+  Line 99: "Replay - Invalid Tick Number"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 93: "Replay - Tick Out Of Range"
+  Line 111: "Replay - Tick Out Of Range"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 104: "Replay - Time Out Of Range"
+  Line 124: "Replay - Time Out Of Range"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 115: "Replay - Jumped To Tick"
+  Line 137: "Replay - Jumped To Tick"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 126: "Replay - Current Info"
+  Line 150: "Replay - Current Info"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 138: "Replay - General Info Console"
+  Line 164: "Replay - General Info Console"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 154: "Replay - Cheater Info Console"
+  Line 182: "Replay - Cheater Info Console"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 167: "Replay - Run Info Console"
+  Line 197: "Replay - Run Info Console"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 183: "Replay - Jump Info Console"
+  Line 215: "Replay - Jump Info Console"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 196: "Replay - Jump Info Console (Block)"
+  Line 230: "Replay - Jump Info Console (Block)"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 209: "Replay - Manual Info Console"
+  Line 245: "Replay - Manual Info Console"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 222: "Replay - Seeked To Tick"
+  Line 260: "Replay - Seeked To Tick"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 234: "Replay - Hide Player Legs - Enable"
+  Line 274: "Replay - Hide Player Legs - Enable"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 244: "Replay - Hide Player Legs - Disable"
+  Line 286: "Replay - Hide Player Legs - Disable"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 254: "Replay - Paused"
+  Line 298: "Replay - Paused"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 264: "Replay - Resumed"
+  Line 310: "Replay - Resumed"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 274: "Replay - Loading"
+  Line 322: "Replay - Timescale Set"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 329: "Replay - Current Timescale"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 336: "Replay - Usage Timescale"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 342: "Replay - Invalid Timescale"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 349: "Replay - Loading"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 284: "Replay - Loading Already"
+  Line 361: "Replay - Loading Already"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 294: "Replay - Invalid UUID"
+  Line 373: "Replay - Invalid UUID"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 304: "Replay - Multiple Matches"
+  Line 385: "Replay - Multiple Matches"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 313: "Replay - Loaded Successfully"
+  Line 396: "Replay - Loaded Successfully"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 323: "Replay - No Loading Progress"
+  Line 408: "Replay - Spectate Failed"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 415: "Replay - No Loading Progress"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 333: "Replay - Loading Progress"
+  Line 427: "Replay - Loading Progress"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 344: "Replay - Loading Completed"
+  Line 440: "Replay - Loading Completed"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 354: "Replay - Loading Cancelled"
+  Line 452: "Replay - Loading Cancelled"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 364: "Replay - Usage Command"
+  Line 464: "Replay - Usage Command"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 372: "Replay - Load Cancelled"
+  Line 474: "Replay - Load Cancelled"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 382: "Replay - Invalid File Format"
+  Line 486: "Replay - Invalid File Format"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 392: "Replay - Manual Replay Failed"
+  Line 498: "Replay - Manual Replay Failed"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 402: "Replay - Manual Replay Saved"
+  Line 510: "Replay - Invalid Manual Replay Duration"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 519: "Replay - Manual Replay Saved"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 413: "Replay - Manual Replay Saved (Console)"
+  Line 532: "Replay - Manual Replay Saved (Console)"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 424: "Replay - Run Replay Failed"
+  Line 545: "Replay - Run Replay Failed"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 434: "Replay - Run Replay Saved"
+  Line 557: "Replay - Run Replay Saved"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 445: "Replay - Run Replay Saved (Console)"
+  Line 570: "Replay - Run Replay Saved (Console)"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 456: "Replay - Wrong Map"
+  Line 583: "Replay - Wrong Map"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 467: "Replay - Unknown Mode"
+  Line 596: "Replay - Unknown Mode"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 478: "Replay - Unknown Style"
+  Line 609: "Replay - Unknown Style"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 489: "Replay List - Check Console"
+  Line 622: "Replay List - Check Console"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 499: "Replay List - Usage Title"
+  Line 634: "Replay List - Usage Title"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 510: "Replay List - Usage General Options"
+  Line 647: "Replay List - Usage General Options"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 526: "Replay List - Usage Type Options"
+  Line 665: "Replay List - Usage Type Options"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 540: "Replay List - No Matching Replays"
+  Line 681: "Replay List - No Matching Replays"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 550: "Cheater Replays - Table Name"
+  Line 693: "Cheater Replays - Table Name"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 560: "Run Replays - Table Name"
+  Line 705: "Run Replays - Table Name"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 570: "Jump Replays - Table Name"
+  Line 717: "Jump Replays - Table Name"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 580: "Manual Replays - Table Name"
+  Line 729: "Manual Replays - Table Name"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 590: "Replay Table Header - Player"
+  Line 741: "Replay Table Header - Player"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 600: "Replay Table Header - Map"
+  Line 753: "Replay Table Header - Map"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 610: "Replay Table Header - Reason"
+  Line 765: "Replay Table Header - Reason"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 620: "Replay Table Header - SteamID"
+  Line 777: "Replay Table Header - SteamID"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 630: "Replay Table Header - UUID"
+  Line 789: "Replay Table Header - UUID"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 640: "Replay Table Header - Course"
+  Line 801: "Replay Table Header - Course"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 650: "Replay Table Header - Mode"
+  Line 813: "Replay Table Header - Mode"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 660: "Replay Table Header - Styles"
+  Line 825: "Replay Table Header - Styles"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 670: "Replay Table Header - Time"
+  Line 837: "Replay Table Header - Time"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 680: "Replay Table Header - Teleports"
+  Line 849: "Replay Table Header - Teleports"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 690: "Replay Table Header - Jump Type"
+  Line 861: "Replay Table Header - Jump Type"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 700: "Replay Table Header - Distance"
+  Line 873: "Replay Table Header - Distance"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 710: "Replay Table Header - Block"
+  Line 885: "Replay Table Header - Block"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 720: "Replay Table Header - Strafes"
+  Line 897: "Replay Table Header - Strafes"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 730: "Replay Table Header - Saved By"
+  Line 909: "Replay Table Header - Saved By"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 740: "Replay - Not Found"
+  Line 921: "Replay - Not Found"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 748: "Replay - No Course"
+  Line 931: "Replay - No Course"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 756: "Replay - Invalid Mode Arg"
+  Line 941: "Replay - Invalid Mode Arg"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 764: "Replay - SR Not Found"
+  Line 951: "Replay - SR Not Found"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 772: "Replay - SPB Not Found"
+  Line 961: "Replay - SPB Not Found"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 780: "Replay - Global Mode Only"
+  Line 971: "Replay - Global Mode Only"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 788: "Replay - API Not Available"
+  Line 981: "Replay - API Not Available"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 796: "Replay - Querying WR"
+  Line 991: "Replay - Querying WR"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 804: "Replay - WR Not Found"
+  Line 1001: "Replay - WR Not Found"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 812: "Replay - Querying GPB"
+  Line 1011: "Replay - Querying GPB"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 820: "Replay - GPB Not Found"
+  Line 1021: "Replay - GPB Not Found"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 828: "Replay Request - Sending"
+  Line 1031: "Replay Request - Sending"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 837: "Replay Request - Already Requested"
+  Line 1042: "Replay Request - Already Requested"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 846: "Replay Request - Error"
+  Line 1053: "Replay Request - Error"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
+  Line 1063: "Replay Controls - Not Watching"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 1069: "Replay Controls - Show Cursor"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 1075: "Replay Controls - Hide Cursor"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 1081: "Replay Controls - Skip Breather"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 1087: "Replay Controls - Skip Pause"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 1093: "Replay Controls - Tick"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 1099: "Replay Controls - Previous Tick"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 1105: "Replay Controls - Next Tick"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 1111: "Replay Controls - Split"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 1118: "Replay Controls - Checkpoint"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 1125: "Replay Controls - Stage"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 1132: "Replay Controls - Zone Split"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 1138: "Replay Controls - Zone Checkpoint"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 1144: "Replay Controls - Zone Stage"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 1150: "Replay Controls - Zone Teleport"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 1156: "Replay Controls - Time"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 1162: "Replay Controls - Hide Controls"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 1168: "Replays - Window Title"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 1174: "Replays - Window Runs"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 1180: "Replays - Window Jumps"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 1186: "Replays - Window Manual"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 1192: "Replays - Window TPs"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 1198: "Replays - Window Filters"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 1205: "Replays - Window None"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 1211: "Replays - Window Copy IDs"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 1217: "Replays - IDs"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 1224: "Replay - Jump Replay Saved"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
 
-cs2kz-spec.phrases.txt
+translations/cs2kz-spec.phrases.txt
 ----------------------------------------------------------------------
   Line 3: "Spec Command Usage"
     Missing (4): fi, it, lv, tr
-  Line 15: "Spectator List (None)"
+  Line 17: "Spectator List (None)"
     Missing (4): fi, it, lv, tr
-  Line 27: "Spectator List"
+  Line 31: "Spectator List"
     Missing (4): fi, it, lv, tr
-  Line 41: "Target Spectator List (None)"
+  Line 47: "Target Spectator List (None)"
     Missing (4): fi, it, lv, tr
-  Line 55: "Target Spectator List"
+  Line 63: "Target Spectator List"
     Missing (4): fi, it, lv, tr
-  Line 69: "Spectate Failure (Generic)"
+  Line 79: "Spectate Failure (Generic)"
     Missing (4): fi, it, lv, tr
-  Line 81: "Spectate Failure (Dead)"
+  Line 93: "Spectate Failure (Dead)"
     Missing (4): fi, it, lv, tr
-  Line 93: "Spectate Failure (Player Not Found)"
+  Line 107: "Spectate Failure (Not In Control)"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 113: "Spectate Failure (Player Not Found)"
     Missing (4): fi, it, lv, tr
+  Line 127: "Spectate - Picker Title"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
 
-cs2kz-telemetry.phrases.txt
+translations/cs2kz-telemetry.phrases.txt
 ----------------------------------------------------------------------
   Line 3: "Telemetry - Modern Bhop Stats"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 14: "Telemetry - Legacy Bhop Stats"
+  Line 16: "Telemetry - Legacy Bhop Stats"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 25: "Telemetry - Reset Bhop Stats"
+  Line 29: "Telemetry - Reset Bhop Stats"
     Missing (7): de, fi, it, lv, pl, sv, tr
 
-cs2kz-timer-coursetop.phrases.txt
+translations/cs2kz-timer-coursetop.phrases.txt
 ----------------------------------------------------------------------
   Line 3: "Course Top - Table Name (Server Overall)"
     Missing (2): it, tr
-  Line 18: "Course Top - Table Name (Server Pro)"
+  Line 20: "Course Top - Table Name (Server Pro)"
     Missing (2): it, tr
-  Line 33: "Course Top - Table Name (Global Overall)"
+  Line 37: "Course Top - Table Name (Global Overall)"
     Missing (2): it, tr
-  Line 48: "Course Top - Table Name (Global Pro)"
+  Line 54: "Course Top - Table Name (Global Pro)"
     Missing (2): it, tr
-  Line 143: "Course Top Header - Points"
+  Line 161: "Course Top Header - Points"
     Missing (2): it, tr
+  Line 267: "Course Top - Window Ranking"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 273: "Course Top - Window Overall"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 279: "Course Top - Window Pro"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 285: "Course Top - Window Global"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 291: "Course Top - Window Server"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 297: "Course Top - Window Rank"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 303: "Course Top - Window Player"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 309: "Course Top - Window Time"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 315: "Course Top - Window Overall Points"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 321: "Course Top - Window Pro Points"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 327: "Course Top - Window Date"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 333: "Course Top - Window Replay"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 339: "Course Top - Window Watch Replay"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 345: "Course Top - Window Copy ID"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 351: "Course Top - Record ID"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 358: "Course Top - Window Copy Workshop ID"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 364: "Course Top - Workshop ID"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 371: "Course Top - Window Previous"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 377: "Course Top - Window Next"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 383: "Course Top - Window Loading"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 389: "Course Top - Window No Data"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 395: "Course Top - Window Failed"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 401: "Course Top - Window Count"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 408: "Course Top - Window Count (No Total)"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 415: "Course Top - Year Ago"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 422: "Course Top - Years Ago"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 429: "Course Top - Month Ago"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 436: "Course Top - Months Ago"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 443: "Course Top - Day Ago"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 450: "Course Top - Days Ago"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 457: "Course Top - Hour Ago"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 464: "Course Top - Hours Ago"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 471: "Course Top - Minute Ago"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 478: "Course Top - Minutes Ago"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 485: "Course Top - Second Ago"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 492: "Course Top - Seconds Ago"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 499: "Course Top - Window No Replay"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 505: "Course Top - Window Other Map"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
 
-cs2kz-timer-personalbest.phrases.txt
+translations/cs2kz-timer-personalbest.phrases.txt
 ----------------------------------------------------------------------
-  Line 145: "PB Time - Overall (Global)"
+  Line 161: "PB Time - Overall (Global)"
     Missing (3): fi, it, tr
-  Line 160: "PB Time - Combined (Global)"
+  Line 178: "PB Time - Combined (Global)"
     Missing (3): fi, it, tr
-  Line 175: "PB Time - Split (Global)"
+  Line 195: "PB Time - Split (Global)"
     Missing (3): fi, it, tr
-  Line 190: "PB Time - Overall Rankless (Global)"
+  Line 212: "PB Time - Overall Rankless (Global)"
     Missing (3): fi, it, tr
-  Line 205: "PB Time - Combined Rankless (Global)"
+  Line 229: "PB Time - Combined Rankless (Global)"
     Missing (3): fi, it, tr
-  Line 220: "PB Time - Split Rankless (Global)"
+  Line 246: "PB Time - Split Rankless (Global)"
     Missing (3): fi, it, tr
 
-cs2kz-timer-toprecord.phrases.txt
+translations/cs2kz-timer-toprecord.phrases.txt
 ----------------------------------------------------------------------
-  Line 21: "WR Header"
+  Line 23: "WR Header"
     Missing (3): fi, it, tr
 
-cs2kz-timer.phrases.txt
+translations/cs2kz-timer.phrases.txt
 ----------------------------------------------------------------------
-  Line 57: "Beat Course Info - Basic"
-    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, ua
-  Line 138: "Beat Course Info - Global Points (TP)"
+  Line 63: "Beat Course Info - Basic"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 157: "Beat Course Info - Global Points (TP)"
     Missing (3): fi, it, tr
-  Line 153: "Beat Course Info - Global Points (PRO)"
+  Line 174: "Beat Course Info - Global Points (PRO)"
     Missing (3): fi, it, tr
-  Line 168: "Beat Course Info - New World Record"
+  Line 191: "Beat Course Info - New World Record"
     Missing (4): fi, it, lv, tr
-  Line 182: "Beat Course Info - New World Record (PRO)"
+  Line 207: "Beat Course Info - New World Record (PRO)"
     Missing (4): fi, it, lv, tr
-  Line 309: "Can't Finish Run (Missed a Checkpoint Zone)"
+  Line 278: "Can't Pause (Too Fast)"
+    Missing (9): de, es, fi, it, ko, lv, pl, sv, tr
+  Line 359: "Can't Finish Run (Missed a Checkpoint Zone)"
     Missing (2): fi, it
-  Line 323: "Can't Finish Run (Missed Checkpoint Zones)"
+  Line 375: "Can't Finish Run (Missed Checkpoint Zones)"
     Missing (2): fi, it
-  Line 338: "Can't Finish Run (Missed Stage)"
+  Line 392: "Can't Finish Run (Missed Stage)"
     Missing (2): fi, it
-  Line 353: "Touched too high stage number (Missed stage)"
+  Line 409: "Touched too high stage number (Missed stage)"
     Missing (2): fi, it
-  Line 368: "No Start Position For Course"
+  Line 426: "No Start Position For Course"
     Missing (2): fi, it
-  Line 383: "No End Position For Course"
+  Line 443: "No End Position For Course"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 393: "No Active Course"
+  Line 455: "No Active Course"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 402: "No Jumpstat Area Found"
+  Line 466: "No Jumpstat Area Found"
     Missing (2): fi, it
-  Line 416: "Turnbinds Disabled"
+  Line 484: "Course Split Reached"
+    Missing (2): fi, it
+  Line 501: "Course Checkpoint Reached"
     Missing (3): fi, it, tr
-  Line 431: "Course Split Reached"
+  Line 517: "Course Stage Reached"
     Missing (2): fi, it
-  Line 446: "Course Checkpoint Reached"
+  Line 536: "Server PB Diff (Overall)"
     Missing (3): fi, it, tr
-  Line 460: "Course Stage Reached"
-    Missing (2): fi, it
-  Line 477: "Server PB Diff (Overall)"
+  Line 552: "Global PB Diff (Overall)"
     Missing (3): fi, it, tr
-  Line 491: "Global PB Diff (Overall)"
+  Line 568: "SR Diff (Overall)"
     Missing (3): fi, it, tr
-  Line 505: "SR Diff (Overall)"
+  Line 584: "WR Diff (Overall)"
     Missing (3): fi, it, tr
-  Line 519: "WR Diff (Overall)"
+  Line 600: "Server PB Diff (Pro)"
     Missing (3): fi, it, tr
-  Line 533: "Server PB Diff (Pro)"
+  Line 616: "Global PB Diff (Pro)"
     Missing (3): fi, it, tr
-  Line 547: "Global PB Diff (Pro)"
+  Line 632: "SR Diff (Pro)"
     Missing (3): fi, it, tr
-  Line 561: "SR Diff (Pro)"
+  Line 648: "WR Diff (Pro)"
     Missing (3): fi, it, tr
-  Line 575: "WR Diff (Pro)"
+  Line 666: "Missed Server PB (Overall)"
+    Missing (2): fi, it
+  Line 683: "Missed Global PB (Overall)"
+    Missing (2): fi, it
+  Line 700: "Missed SR (Overall)"
+    Missing (2): fi, it
+  Line 717: "Missed WR (Overall)"
+    Missing (2): fi, it
+  Line 734: "Missed Server PB (Pro)"
+    Missing (2): fi, it
+  Line 751: "Missed Global PB (Pro)"
+    Missing (2): fi, it
+  Line 768: "Missed SR (Pro)"
+    Missing (2): fi, it
+  Line 785: "Missed WR (Pro)"
+    Missing (2): fi, it
+  Line 802: "Missed Server PB (Overall+Pro)"
+    Missing (2): fi, it
+  Line 819: "Missed Global PB (Overall+Pro)"
+    Missing (2): fi, it
+  Line 836: "Missed SR (Overall+Pro)"
+    Missing (2): fi, it
+  Line 853: "Missed WR (Overall+Pro)"
+    Missing (2): fi, it
+  Line 871: "Compare Command Usage"
+    Missing (2): fi, it
+  Line 887: "Compare Disabled"
+    Missing (2): fi, it
+  Line 903: "Compare Server PB"
+    Missing (2): fi, it
+  Line 919: "Compare Global PB"
+    Missing (2): fi, it
+  Line 935: "Compare Server Record"
+    Missing (2): fi, it
+  Line 951: "Compare World Record"
+    Missing (2): fi, it
+  Line 968: "Request - Failed (Invalid Map)"
     Missing (3): fi, it, tr
-  Line 591: "Missed Server PB (Overall)"
-    Missing (2): fi, it
-  Line 606: "Missed Global PB (Overall)"
-    Missing (2): fi, it
-  Line 621: "Missed SR (Overall)"
-    Missing (2): fi, it
-  Line 636: "Missed WR (Overall)"
-    Missing (2): fi, it
-  Line 651: "Missed Server PB (Pro)"
-    Missing (2): fi, it
-  Line 666: "Missed Global PB (Pro)"
-    Missing (2): fi, it
-  Line 681: "Missed SR (Pro)"
-    Missing (2): fi, it
-  Line 696: "Missed WR (Pro)"
-    Missing (2): fi, it
-  Line 711: "Missed Server PB (Overall+Pro)"
-    Missing (2): fi, it
-  Line 726: "Missed Global PB (Overall+Pro)"
-    Missing (2): fi, it
-  Line 741: "Missed SR (Overall+Pro)"
-    Missing (2): fi, it
-  Line 756: "Missed WR (Overall+Pro)"
-    Missing (2): fi, it
-  Line 772: "Compare Command Usage"
-    Missing (2): fi, it
-  Line 786: "Compare Disabled"
-    Missing (2): fi, it
-  Line 800: "Compare Server PB"
-    Missing (2): fi, it
-  Line 814: "Compare Global PB"
-    Missing (2): fi, it
-  Line 828: "Compare Server Record"
-    Missing (2): fi, it
-  Line 842: "Compare World Record"
-    Missing (2): fi, it
-  Line 857: "Request - Failed (Invalid Map)"
+  Line 983: "Request - Failed (Generic)"
     Missing (3): fi, it, tr
-  Line 870: "Request - Failed (Generic)"
+  Line 998: "Request - Failed (No Course in Current Map)"
     Missing (3): fi, it, tr
-  Line 883: "Request - Failed (No Course in Current Map)"
-    Missing (3): fi, it, tr
-  Line 898: "Timer Stop Sound Enabled"
+  Line 1015: "Timer Stop Sound Enabled"
     Missing (4): fi, it, lv, tr
-  Line 910: "Timer Stop Sound Disabled"
+  Line 1029: "Timer Stop Sound Disabled"
     Missing (4): fi, it, lv, tr
-  Line 922: "Record Volume Set"
+  Line 1043: "Record Volume Set"
     Missing (5): fi, it, lv, sv, tr
-  Line 934: "Map Overlay Enabled"
-    Missing (9): de, es, fi, it, lv, pl, ru, sv, tr
-  Line 941: "Map Overlay Disabled"
-    Missing (9): de, es, fi, it, lv, pl, ru, sv, tr
-  Line 948: "Started Run on Course"
+  Line 1057: "Map Overlay Enabled"
+    Missing (8): de, es, fi, it, lv, pl, sv, tr
+  Line 1067: "Map Overlay Disabled"
+    Missing (8): de, es, fi, it, lv, pl, sv, tr
+  Line 1077: "Started Run on Course"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 959: "Started Run on Non Ranked Course"
+  Line 1090: "Started Run on Non Ranked Course"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 970: "Safeguard - Disable"
+  Line 1103: "Safeguard - Disable"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 978: "Safeguard - Enable"
+  Line 1113: "Safeguard - Enable"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 986: "Safeguard - Enable (PRO)"
+  Line 1123: "Safeguard - Enable (PRO)"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 994: "Safeguard - Blocked"
+  Line 1133: "Safeguard - Blocked"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 1002: "Safeguard - Blocked (Restart)"
+  Line 1143: "Safeguard - Blocked (Restart)"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
 
-cs2kz-tips-general.phrases.txt
+translations/cs2kz-tips-general.phrases.txt
 ----------------------------------------------------------------------
-  Line 147: "Tip - website"
+  Line 165: "Tip - website"
     Missing (4): fi, it, lv, tr
 
-cs2kz-tips-jumpstats.phrases.txt
+translations/cs2kz-tips-jumpstats.phrases.txt
 ----------------------------------------------------------------------
-  Line 35: "Tip - kz_jsfailstats"
+  Line 39: "Tip - kz_jsfailstats"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 44: "Tip - kz_jsfailstatsconsole"
+  Line 50: "Tip - kz_jsfailstatsconsole"
     Missing (7): de, fi, it, lv, pl, sv, tr
-  Line 53: "Tip - kz_jstier"
+  Line 61: "Tip - kz_jstier"
     Missing (5): fi, it, lv, sv, tr
-  Line 64: "Tip - kz_jsextend"
+  Line 74: "Tip - kz_jsextend"
     Missing (5): fi, it, lv, sv, tr
 
-cs2kz-tips-replays.phrases.txt
+translations/cs2kz-tips-replays.phrases.txt
 ----------------------------------------------------------------------
   Line 3: "Tip - kz_replay"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 13: "Tip - kz_replays"
+  Line 15: "Tip - kz_replays"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 23: "Tip - kz_rpgoto"
+  Line 27: "Tip - kz_rpgoto"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 33: "Tip - kz_rpgototick"
+  Line 39: "Tip - kz_rpgototick"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 43: "Tip - kz_rpinfo"
+  Line 51: "Tip - kz_rpinfo"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 53: "Tip - kz_rppause"
+  Line 63: "Tip - kz_rppause"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 63: "Tip - kz_rploadprogress"
+  Line 75: "Tip - kz_rploadprogress"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 73: "Tip - kz_rpcancelload"
+  Line 87: "Tip - kz_rpcancelload"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 83: "Tip - kz_rpseek"
+  Line 99: "Tip - kz_rpseek"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 93: "Tip - kz_rpsave"
+  Line 111: "Tip - kz_rpsave"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 103: "Tip - Replay Storage Policy"
+  Line 123: "Tip - Replay Storage Policy"
     Missing (6): es, fi, it, lv, sv, tr
-  Line 113: "Tip - kz_rphidelegs"
+  Line 135: "Tip - kz_rphidelegs"
     Missing (6): es, fi, it, lv, sv, tr
 
-cs2kz-tips-timer.phrases.txt
+translations/cs2kz-tips-timer.phrases.txt
 ----------------------------------------------------------------------
   Line 3: "Tip - kz_comparelevel"
     Missing (2): fi, it
 
-cs2kz-tips-visual.phrases.txt
+translations/cs2kz-tips-visual.phrases.txt
 ----------------------------------------------------------------------
-  Line 67: "Tip - kz_fov"
+  Line 75: "Tip - kz_fov"
     Missing (7): de, fi, it, lv, pl, sv, tr
 
-cs2kz-ztopwatch.phrases.txt
+translations/cs2kz-tips.phrases.txt
+----------------------------------------------------------------------
+  Line 42: "Welcome - Unavailable"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 48: "Welcome - Title"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 54: "Welcome - Intro"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 60: "Welcome - Goal"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 66: "Welcome - Mode Title"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 72: "Welcome - Mode Lead"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 78: "Welcome - Mode Classic"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 84: "Welcome - Mode Classic Text"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 90: "Welcome - Mode Vanilla"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 96: "Welcome - Mode Vanilla Text"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 102: "Welcome - Mode Later"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 109: "Welcome - Radio Title"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 115: "Welcome - Radio Press"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 122: "Welcome - Radio Open"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 128: "Welcome - Radio Save"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 134: "Welcome - Radio Runs"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 140: "Welcome - Commands Title"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 146: "Welcome - Commands Lead"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 152: "Welcome - Command Restart"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 158: "Welcome - Command Noclip"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 164: "Welcome - Command Courses"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 170: "Welcome - Command Options"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 176: "Welcome - Command PB"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 182: "Welcome - Command WR"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 188: "Welcome - Command Hide"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 194: "Welcome - More Type"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 201: "Welcome - More Help"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+  Line 207: "Welcome - More Again"
+    Missing (12): chi, de, es, fi, it, ko, lv, pl, ru, sv, tr, zho
+
+translations/cs2kz-ztopwatch.phrases.txt
 ----------------------------------------------------------------------
   Line 3: "Zone Stopwatch - Point Set"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 12: "Zone Stopwatch - Point Name - Start 1"
+  Line 14: "Zone Stopwatch - Point Name - Start 1"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 20: "Zone Stopwatch - Point Name - Start 2"
+  Line 24: "Zone Stopwatch - Point Name - Start 2"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 28: "Zone Stopwatch - Point Name - End 1"
+  Line 34: "Zone Stopwatch - Point Name - End 1"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 36: "Zone Stopwatch - Point Name - End 2"
+  Line 44: "Zone Stopwatch - Point Name - End 2"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 44: "Zone Stopwatch - Timer Running"
+  Line 54: "Zone Stopwatch - Timer Running"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 52: "Zone Stopwatch - Enabled"
+  Line 64: "Zone Stopwatch - Enabled"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 60: "Zone Stopwatch - Disabled"
+  Line 74: "Zone Stopwatch - Disabled"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 68: "Zone Stopwatch - Reset"
+  Line 84: "Zone Stopwatch - Reset"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 76: "Zone Stopwatch - Start On Jump Enabled"
+  Line 94: "Zone Stopwatch - Start On Jump Enabled"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 84: "Zone Stopwatch - Start On Jump Disabled"
+  Line 104: "Zone Stopwatch - Start On Jump Disabled"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 92: "Zone Stopwatch - Stop On Land Enabled"
+  Line 114: "Zone Stopwatch - Stop On Land Enabled"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 100: "Zone Stopwatch - Stop On Land Disabled"
+  Line 124: "Zone Stopwatch - Stop On Land Disabled"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 108: "Zone Stopwatch - Time"
+  Line 134: "Zone Stopwatch - Time"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 118: "Zone Stopwatch - Status Header"
+  Line 146: "Zone Stopwatch - Status Header"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 127: "Zone Stopwatch - Status Point"
+  Line 157: "Zone Stopwatch - Status Point"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 137: "Zone Stopwatch - Status Next"
+  Line 169: "Zone Stopwatch - Status Next"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 145: "Zone Stopwatch - Status On"
+  Line 179: "Zone Stopwatch - Status On"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 153: "Zone Stopwatch - Status Off"
+  Line 189: "Zone Stopwatch - Status Off"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 161: "Zone Stopwatch - Status Set"
+  Line 199: "Zone Stopwatch - Status Set"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 169: "Zone Stopwatch - Status Unset"
+  Line 209: "Zone Stopwatch - Status Unset"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 177: "Zone Stopwatch - Status Options"
+  Line 219: "Zone Stopwatch - Status Options"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 187: "Zone Stopwatch - Usage"
+  Line 231: "Zone Stopwatch - Usage"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
-  Line 195: "Zone Stopwatch - Usage - Console"
+  Line 241: "Zone Stopwatch - Usage - Console"
     Missing (8): de, es, fi, it, lv, pl, sv, tr
 
 ======================================================================
