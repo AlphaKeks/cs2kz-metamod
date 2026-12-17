@@ -9,29 +9,29 @@ Automated translation linter reports for cs2kz-metamod.
 | **Linter Errors** | 0 |
 | **Linter Warnings** | 0 |
 | **Total Languages** | 15 |
-| **Total Phrases** | 1269 |
-| **Phrases Missing Translations** | 1051 |
-| **Total Missing Entries** | 8517 |
+| **Total Phrases** | 1272 |
+| **Phrases Missing Translations** | 1054 |
+| **Total Missing Entries** | 8301 |
 | **Menu Files** | 11 |
 
 ## Language Coverage (Phrases)
 
 ```
-  chi (schinese)       [███████████████░░░░░]  79.9% (1014/1269)
-  de (german)          [████████░░░░░░░░░░░░]  41.1% (521/1269)
-  en (english)         [████████████████████] 100.0% (1269/1269)
-  es (spanish)         [███████░░░░░░░░░░░░░]  38.2% (485/1269)
-  fi (finnish)         [███░░░░░░░░░░░░░░░░░]  18.5% (235/1269)
-  it (italian)         [███░░░░░░░░░░░░░░░░░]  17.9% (227/1269)
-  ko (koreana)         [██████████░░░░░░░░░░]  51.6% (655/1269)
-  lv (latvian)         [█████░░░░░░░░░░░░░░░]  25.9% (329/1269)
-  nl (dutch)           [████████████████████] 100.0% (1269/1269)
-  pl (polish)          [████████░░░░░░░░░░░░]  41.2% (523/1269)
-  ru (russian)         [███████████████░░░░░]  78.5% (996/1269)
-  sv (swedish)         [██████░░░░░░░░░░░░░░]  31.0% (393/1269)
-  tr (turkish)         [████░░░░░░░░░░░░░░░░]  20.8% (264/1269)
-  ua (ukrainian)       [████████████████████] 100.0% (1269/1269)
-  zho (tchinese)       [████████████████░░░░]  84.2% (1069/1269)
+  chi (schinese)       [███████████████████░]  99.8% (1269/1272)
+  de (german)          [████████░░░░░░░░░░░░]  41.0% (521/1272)
+  en (english)         [████████████████████] 100.0% (1272/1272)
+  es (spanish)         [███████░░░░░░░░░░░░░]  38.1% (485/1272)
+  fi (finnish)         [███░░░░░░░░░░░░░░░░░]  18.5% (235/1272)
+  it (italian)         [███░░░░░░░░░░░░░░░░░]  17.8% (227/1272)
+  ko (koreana)         [██████████░░░░░░░░░░]  51.5% (655/1272)
+  lv (latvian)         [█████░░░░░░░░░░░░░░░]  25.9% (329/1272)
+  nl (dutch)           [████████████████████] 100.0% (1272/1272)
+  pl (polish)          [████████░░░░░░░░░░░░]  41.1% (523/1272)
+  ru (russian)         [███████████████░░░░░]  78.3% (996/1272)
+  sv (swedish)         [██████░░░░░░░░░░░░░░]  30.9% (393/1272)
+  tr (turkish)         [████░░░░░░░░░░░░░░░░]  20.8% (264/1272)
+  ua (ukrainian)       [███████████████████░]  99.8% (1269/1272)
+  zho (tchinese)       [████████████████░░░░]  84.0% (1069/1272)
 ```
 
 ## Menu Translation Status
@@ -81,9 +81,9 @@ Automated translation linter reports for cs2kz-metamod.
 
 ## Last Updated
 
-- **Commit:** [`21d0e105`](https://github.com/AlphaKeks/cs2kz-metamod/commit/21d0e10589b6b30938eb95154d9f2ab3c91c6601)
-- **Time:** 2026-11-29 07:41:27 UTC
-- **Message:** Consider overflow as valid reason for away
+- **Commit:** [`c77cc45f`](https://github.com/AlphaKeks/cs2kz-metamod/commit/c77cc45f84c25d33ecc4cd9c3b94a7bf7c9cfcff)
+- **Time:** 2026-12-17 13:04:37 UTC
+- **Message:** Reconnect to API in case of already connected error
 
 ---
 
